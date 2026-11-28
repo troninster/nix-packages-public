@@ -68,16 +68,16 @@ let
 in
 stdenv.mkDerivation (finalAttrs: {
   pname = "deepseek-harness";
-  version = "0.2.3-alpha.2";
+  version = "0.2.3-alpha.3";
 
   src = fetchFromGitHub {
     owner = "deepseek-ai";
     repo = "deepseek-harness";
-    rev = "4b399c39a6d1479cd84ca591b4d7c88e24d38a96";
-    hash = "sha256-rahOnpB3BGTEg5hscD6YlRWgCRNmhW00YF0j43AuSTU=";
+    rev = "841f76d3c51966375ebed9b25512ebce4ac02079";
+    hash = "sha256-WNu1bNrifAeabphYwpQvRVq6VTvhKTXB86RzCY0DtTI=";
   };
 
-  pnpmDepsHash = "sha256-etlaw1RJkxb/KcLN0Nk9QEb9M0izXT9b4MH2hudRr5A=";
+  pnpmDepsHash = "sha256-o/SYWaQOu/6lb7g9zYREggDBRuUKTJoAIIUO7OA3pBU=";
   pnpmInstallFlags = [ "--force=false" ];
   pnpmDeps = pnpmHooks.fetchPnpmDeps {
     inherit (finalAttrs) pname version src pnpmInstallFlags;
