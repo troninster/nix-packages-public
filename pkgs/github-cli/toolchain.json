@@ -1,6 +1,6 @@
 {
-  "nixpkgs_rev": "c555305170f8bdcc9d420912c04cdf3d6d61d08c",
-  "nixpkgs_hash": "sha256-P2MPChVGraSc3Lt8RCUpTwu07reSinLxqmVV/rzq2io=",
+  "nixpkgs_rev": "f13cc2263db2091fb4650f8029eb334455cbde33",
+  "nixpkgs_hash": "sha256-MUOpxIfAgUwK21CCfOOVW5fUuVQZp0NF0aIqd5iCPYA=",
   "go_attr": "go_1_27",
   "go_version": "1.27.4"
 }
