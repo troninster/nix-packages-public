@@ -98,7 +98,7 @@ jobs:
 
       - name: Configure Cachix
         if: ${{ steps.update.outputs.changed == 'true' && steps.cachix.outputs.enabled == 'true' }}
-        uses: cachix/cachix-action@5f2d7c5294214f71b873db4b969586b980625e71 # v17
+        uses: cachix/cachix-action@db925c3132f7fabf33e4c53b1da69595cfb2405a # v17
         env:
           CACHIX_CACHE_NAME: ${{ vars.CACHIX_CACHE_NAME }}
           CACHIX_AUTH_TOKEN: ${{ secrets.CACHIX_AUTH_TOKEN }}
