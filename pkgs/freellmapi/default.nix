@@ -10,17 +10,17 @@
 # Vendored upstream: pinned FreeLLMAPI source with no local source changes.
 buildNpmPackage rec {
   pname = "freellmapi";
-  version = "0.16.78";
+  version = "0.16.79";
 
   src = fetchFromGitHub {
     owner = "tashfeenahmed";
     repo = "freellmapi";
-    rev = "c26072b62cd13fe3f4b2322f119f8d241247c287";
-    hash = "sha256-pw7cFFjEkyiXfBwd5XzcvhjDHbn9FzObviJO0CTk+D8=";
+    rev = "54e5e4e82180cf1a172b1fea02ab7a3c77679935";
+    hash = "sha256-aIWeSAj7IKb8TL5i9J4o+y/S7Yc/HfypKwLHA5A82bk=";
   };
 
   nodejs = nodejs_22;
-  npmDepsHash = "sha256-Xm379Z/uS/voKHCUB/ycP2AFxKJnXmg3CvogM5w50Us=";
+  npmDepsHash = "sha256-teVDUjajExFIgYAh4Rg3KCmwZQZyaTgu9YTM8OTw6cI=";
 
   # Upstream's root build now includes a CLI workspace. This package exposes
   # the existing server/client runtime only, so keep those two builds explicit.
