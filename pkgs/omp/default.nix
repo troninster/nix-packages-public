@@ -8,11 +8,11 @@
 
 stdenv.mkDerivation (finalAttrs: {
   pname = "omp";
-  version = "19.8.8";
+  version = "19.8.9";
 
   src = fetchurl {
     url = "https://github.com/can1357/oh-my-pi/releases/download/v${finalAttrs.version}/omp-linux-x64";
-    hash = "sha256-pqU/HE+d8Sy40LJqsyOt0VrE6PuOHx817f64HADVYIs=";
+    hash = "sha256-nnvBIXmG7b9AwBP6ibQbztO4vv1Ce6znNtCqdEFRCOk=";
   };
 
   dontUnpack = true;
