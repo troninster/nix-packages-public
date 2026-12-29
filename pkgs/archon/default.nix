@@ -8,11 +8,11 @@
 
 stdenv.mkDerivation rec {
   pname = "archon";
-  version = "0.21.0";
+  version = "0.21.2";
 
   src = fetchurl {
     url = "https://github.com/coleam00/Archon/releases/download/v${version}/archon-linux-x64";
-    hash = "sha256-JLhOp1OoiTJ/Pd8/vsH+GYrLMQ1NCPwRyNpQ2ApxYk0=";
+    hash = "sha256-r7OJtLZUTR7j5laosF1zJ7RCZwEvohZFJcJZsBIbJTA=";
   };
 
   dontUnpack = true;
