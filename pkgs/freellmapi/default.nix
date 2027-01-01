@@ -10,13 +10,13 @@
 # Vendored upstream: pinned FreeLLMAPI source with no local source changes.
 buildNpmPackage rec {
   pname = "freellmapi";
-  version = "0.16.93";
+  version = "0.16.94";
 
   src = fetchFromGitHub {
     owner = "tashfeenahmed";
     repo = "freellmapi";
-    rev = "15047c404699609efc00ff5778c3d184c50606c2";
-    hash = "sha256-zgtvRk5rTF4LUSVvB9jHxBaw++kbUGntQ7QmIAVSgHk=";
+    rev = "63b66f346e1ad9547f2f664bb3f660917e259292";
+    hash = "sha256-osnQlBnqZT4mqj8rb5SzYsga8Ke2mOfJqxXRYd0jRas=";
   };
 
   nodejs = nodejs_22;
